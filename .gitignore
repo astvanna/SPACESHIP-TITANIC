@@ -1,1 +1,4 @@
 .ipynb_checkpoints/
+.resume/
+*.session
+resume_*.json
