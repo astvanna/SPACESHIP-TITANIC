@@ -1,0 +1,8 @@
+Model,Dataset,CV_Accuracy
+HistGradientBoosting (Tuned),FULL,0.8171
+Soft-Vote Ensemble (70% HGB + 10% GB + 20% RF),FULL+REDUCED,0.81468
+Gradient Boosting (Tuned),FULL,0.81192
+Random Forest (Tuned),REDUCED,0.80536
+Logistic Regression (Tuned),FULL,0.79903
+KNN (Tuned),REDUCED,0.79282
+Baseline (Dummy Most Frequent),FULL,0.50362
