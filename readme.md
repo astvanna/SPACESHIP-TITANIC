@@ -19,7 +19,7 @@ The workflow covers domain-driven missing-value imputation (using `CryoSleep`, p
 ## Project Structure
 
 ```text
-SPACESHIP-TITANIC-ANNA-NANE/
+SPACESHIP-TITANIC/
 ├── data/
 │   ├── raw/                                  # Untouched Kaggle files (train.csv, test.csv, sample_submission.csv)
 │   └── processed/                            # Cleaned, engineered, and encoded datasets (train_processed.csv, test_processed.csv)
@@ -123,4 +123,7 @@ The `scraping/` folder contains the Instagram scraper notebook, which collects p
 ## AI Assistance
 
 * **Google Gemini** supported this project with refining **Matplotlib** and **Seaborn** visualizations, reviewing concepts (**5-fold Stratified Cross-Validation**, **`GridSearchCV`**, and permutation feature importance), troubleshooting the **Instaloader** session workflow, and structuring the **`README.md`**.
+<<<<<<< HEAD
 
+=======
+>>>>>>> 56417ff0285b3f617dd3fc555879682d72e3db0c
