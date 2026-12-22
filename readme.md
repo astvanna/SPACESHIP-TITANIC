@@ -19,7 +19,7 @@ The workflow covers domain-driven missing-value imputation (using `CryoSleep`, p
 ## Project Structure
 
 ```text
-SPACESHIP-TITANIC-ANNA-NANE/
+SPACESHIP-TITANIC/
 ├── data/
 │   ├── raw/                                  # Untouched Kaggle files (train.csv, test.csv, sample_submission.csv)
 │   └── processed/                            # Cleaned, engineered, and encoded datasets (train_processed.csv, test_processed.csv)
